@@ -1,0 +1,7 @@
+E:\ABO\Eğitimler\C#\C# Practise\01_BankSystem\obj\Debug\01_BankSystem.csproj.AssemblyReference.cache
+E:\ABO\Eğitimler\C#\C# Practise\01_BankSystem\obj\Debug\01_BankSystem.csproj.CoreCompileInputs.cache
+E:\ABO\Eğitimler\C#\C# Practise\01_BankSystem\bin\Debug\01_BankSystem.exe.config
+E:\ABO\Eğitimler\C#\C# Practise\01_BankSystem\bin\Debug\01_BankSystem.exe
+E:\ABO\Eğitimler\C#\C# Practise\01_BankSystem\bin\Debug\01_BankSystem.pdb
+E:\ABO\Eğitimler\C#\C# Practise\01_BankSystem\obj\Debug\01_BankSystem.exe
+E:\ABO\Eğitimler\C#\C# Practise\01_BankSystem\obj\Debug\01_BankSystem.pdb
